@@ -40,3 +40,22 @@
 * 7 Il cartello si trova in un buco nel soffito del tempio sopra una torcia di redstone.
 
      - Il cartello va solo premuto.
+
+
+
+* 8 Il cartello si trova in una cassa nascosta nella parte in alto a destra dal fungo gigante (si può aprire dal basso senza fare parkour.
+
+     - Il cartello va posizionato sulla parte esterna dell'unica finestra del fungo (in alto dietro al fungo gigante)
+
+
+
+* 9 Il cartello si trova all'esterno nella parte dietro dell'end city.
+
+     - Il cartello va solo premuto.
+
+
+
+* 10 Il cartello si trova... EH VOLEVI!
+  Guardati sempre le spalle.
+  
+     - Il cartello va posizionato sul bottone di clay nella skin di Eren.
